@@ -253,114 +253,78 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
         {/* ============================================================
             1. HERO SECTION
         ============================================================ */}
-        <section className="relative overflow-hidden pt-12 pb-16 lg:py-24 bg-gradient-to-b from-[#0C4F33] via-[#0E472F] to-[#0A3824] text-[#FBF8F1]">
-          {/* Subtle Ambient Radial Glows */}
-          <div
-            aria-hidden="true"
-            className="absolute top-0 right-1/4 w-[500px] h-[500px] rounded-full bg-[#2C965D]/15 blur-3xl pointer-events-none"
-          />
-          <div
-            aria-hidden="true"
-            className="absolute bottom-0 left-10 w-[420px] h-[420px] rounded-full bg-[#E8AA4E]/10 blur-3xl pointer-events-none"
-          />
+        <section className="eventdesk-hero relative isolate overflow-hidden border-b border-border pt-12 pb-16 lg:py-24">
+          <div aria-hidden="true" className="eventdesk-grid absolute inset-0 -z-10 opacity-70" />
+          <div aria-hidden="true" className="absolute right-[-12rem] top-[-10rem] h-[34rem] w-[34rem] rounded-full border border-primary/10" />
+          <div aria-hidden="true" className="absolute right-[-7rem] top-[-5rem] h-[24rem] w-[24rem] rounded-full border border-primary/10" />
 
           <div className="container relative z-10 mx-auto px-4 sm:px-6 max-w-7xl">
-            <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-              {/* Left Column: Copy & Actions */}
-              <div className="lg:col-span-7">
-                {/* Developer Credit Eyebrow */}
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FBF8F1]/10 border border-[#FBF8F1]/15 text-xs text-[#E8AA4E] font-mono mb-6">
-                  <span className="w-2 h-2 rounded-full bg-[#2C965D] animate-pulse" />
-                  <span>Bluewaves Technology &amp; Software Development · Lab Venture</span>
+            <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+              <div className="lg:col-span-6">
+                <div className="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground mb-6">
+                  <span className="h-px w-8 bg-primary" />
+                  Events, beautifully organised
+                </div>
+                <div className="flex items-center gap-4 mb-5">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-primary/10 text-primary ring-1 ring-primary/25 flex items-center justify-center shrink-0">
+                    <GemMark size={30} />
+                  </div>
+                  <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-foreground leading-[0.98]">
+                    EventDesk<span className="text-primary">.</span>
+                  </h1>
                 </div>
 
-                <div className="flex items-center gap-4 mb-4">
-                  <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-[#FBF8F1] text-[#0C4F33] flex items-center justify-center shadow-xl border border-white/30 shrink-0">
-                    <GemMark size={36} />
-                  </div>
-                  <div>
-                    <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-[#FBF8F1] leading-tight">
-                      EventDesk<span className="text-[#E8AA4E]">.</span>
-                    </h1>
-                  </div>
-                </div>
-
-                <p className="text-xl sm:text-2xl font-medium text-[#FBF8F1] mt-2 mb-4 leading-snug">
-                  Every event starts here. Plan events, manage budgets, and discover vendors — all in one place.
+                <p className="max-w-xl text-xl sm:text-2xl font-medium text-foreground leading-snug mb-5">
+                  The calm, clear workspace behind your best events.
+                </p>
+                <p className="max-w-xl text-sm sm:text-base text-muted-foreground leading-relaxed mb-8">
+                  Plan with confidence, keep budgets in view, and bring trusted vendors into one seamless workflow — from the first idea to the final detail.
                 </p>
 
-                <p className="text-sm sm:text-base text-[#FBF8F1]/80 max-w-2xl leading-relaxed mb-8">
-                  EventDesk gives event planners and vendors one unified workspace. Build categorized budgets with
-                  live spend alerts, track line-item estimates vs. actuals, compare vendors, export polished on-device
-                  client PDF reports, and contact vetted vendors directly on WhatsApp without intermediary servers.
-                </p>
-
-                {/* Core Invariants / Badges */}
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-                  <div className="p-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                    <div className="text-[11px] font-mono text-[#E8AA4E] uppercase">Sign-in</div>
-                    <div className="text-xs font-bold mt-1 text-[#FBF8F1]">Google Only</div>
-                  </div>
-                  <div className="p-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                    <div className="text-[11px] font-mono text-[#E8AA4E] uppercase">Vendors</div>
-                    <div className="text-xs font-bold mt-1 text-[#FBF8F1]">3-Day Free Trial</div>
-                  </div>
-                  <div className="p-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                    <div className="text-[11px] font-mono text-[#E8AA4E] uppercase">Privacy</div>
-                    <div className="text-xs font-bold mt-1 text-[#FBF8F1]">Zero Ads / Trackers</div>
-                  </div>
-                  <div className="p-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
-                    <div className="text-[11px] font-mono text-[#E8AA4E] uppercase">Session</div>
-                    <div className="text-xs font-bold mt-1 text-[#FBF8F1]">30m Auto-Lockout</div>
-                  </div>
-                </div>
-
-                {/* CTAs: Google Play Download + Terms & Privacy Actions */}
-                <div className="flex flex-wrap items-center gap-3">
+                <div className="flex flex-wrap items-center gap-3 mb-10">
                   <GooglePlayButton />
+                  <Button asChild variant="outline" className="h-12 border-border bg-background/40 text-foreground hover:bg-secondary">
+                    <a href="#features">Explore the workspace <ArrowDown className="h-4 w-4" /></a>
+                  </Button>
+                </div>
 
-                  <a
-                    href="#terms"
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#E8AA4E] hover:bg-[#f3b55c] text-[#301D0D] font-bold text-sm transition-all shadow-lg shadow-[#E8AA4E]/20"
-                  >
-                    <span>Read Terms &amp; Conditions</span>
-                    <ChevronDown className="w-4 h-4" />
-                  </a>
-
-                  <a
-                    href="#privacy"
-                    className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-[#FBF8F1] border border-white/20 font-semibold text-sm transition-all"
-                  >
-                    <span>Privacy Policy</span>
-                    <Lock className="w-4 h-4 text-[#E8AA4E]" />
-                  </a>
+                <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-border/80 pt-5 text-xs text-muted-foreground">
+                  <span className="inline-flex items-center gap-2"><Shield className="h-4 w-4 text-primary" /> Privacy-first by design</span>
+                  <span className="inline-flex items-center gap-2"><Calendar className="h-4 w-4 text-primary" /> Planner and vendor tools</span>
+                  <span className="inline-flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-primary" /> Ready for Android</span>
                 </div>
               </div>
 
-              {/* Right Column: Visual Showcase Mockup */}
-              <div className="lg:col-span-5">
-                <div className="relative rounded-3xl overflow-hidden border border-white/20 shadow-2xl bg-[#072114]/90 p-2 sm:p-3">
-                  <img
-                    src="/image/work/eventdesk.jpg"
-                    alt="EventDesk Mobile App Interface & Feature Overview"
-                    className="w-full h-auto rounded-2xl object-cover object-center shadow-lg"
-                    loading="eager"
-                    width={1200}
-                    height={750}
-                  />
-
-                  {/* Clean Download Callout */}
-                  <div className="mt-3 p-3.5 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between gap-3 text-xs text-[#FBF8F1]/90">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-7 h-7 rounded-lg bg-[#2C965D] text-white flex items-center justify-center font-bold text-xs">
-                        <Check className="w-4 h-4 stroke-[3]" />
+              <div className="lg:col-span-6">
+                <div className="relative mx-auto max-w-[650px]">
+                  <div className="absolute -inset-5 rounded-[2rem] bg-primary/10 blur-2xl" aria-hidden="true" />
+                  <div className="relative overflow-hidden border border-border/80 bg-card/80 p-2 shadow-2xl shadow-black/30">
+                    <img
+                      src="/image/work/eventdesk.jpg"
+                      alt="EventDesk app preview showing event planning tools"
+                      className="aspect-[1.45] w-full object-cover object-center"
+                      loading="eager"
+                      width={1200}
+                      height={750}
+                    />
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-t border-border px-4 py-4 sm:px-5">
+                      <div className="flex items-center gap-3">
+                        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/12 text-primary">
+                          <WandSparkles className="h-4 w-4" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-semibold text-foreground">One view, every moving part</div>
+                          <div className="text-xs text-muted-foreground">Budgets · vendors · checklists · reports</div>
+                        </div>
                       </div>
-                      <div>
-                        <div className="font-bold text-white text-xs">Android Ready</div>
-                        <div className="text-[11px] text-[#FBF8F1]/70">Available on Google Play</div>
-                      </div>
+                      <span className="inline-flex items-center gap-2 text-xs font-medium text-muted-foreground">
+                        <span className="h-2 w-2 rounded-full bg-primary" /> Made for real-world planning
+                      </span>
                     </div>
-                    <GooglePlayButton size="sm" />
+                  </div>
+                  <div className="absolute -bottom-5 -left-4 hidden items-center gap-3 border border-border bg-card px-4 py-3 shadow-xl sm:flex">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary"><Check className="h-4 w-4" /></span>
+                    <span className="text-xs font-semibold text-foreground">Clear plans. Confident delivery.</span>
                   </div>
                 </div>
               </div>
@@ -369,40 +333,40 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
         </section>
 
         {/* Quick Legal Jump Bar */}
-        <section className="bg-[#EEE8D6] border-y border-[#DDE3DF] py-4">
+        <section className="bg-card border-y border-border py-4">
           <div className="container mx-auto px-4 max-w-7xl">
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-              <div className="flex items-center gap-2 text-xs text-[#143525]">
-                <Shield className="w-4 h-4 text-[#0C4F33] shrink-0" />
-                <span className="font-bold">Required In-App Links:</span>
+              <div className="flex items-center gap-2 text-xs text-foreground">
+                <Shield className="w-4 h-4 text-primary shrink-0" />
+                <span className="font-bold">Product information:</span>
                 <span className="text-muted-foreground">
-                  Quick anchors for Google Play Console, in-app sign-up checkboxes, and data audit.
+                  Official terms, privacy details, subscriptions, and safety information.
                 </span>
               </div>
               <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
                 <a
                   href="#terms"
-                  className="px-3 py-1.5 rounded-lg bg-white border border-[#DDE3DF] text-[#0C4F33] font-semibold hover:border-[#0C4F33] transition-colors"
+                  className="px-3 py-1.5 rounded-md bg-background border border-border text-muted-foreground font-semibold hover:border-primary hover:text-primary transition-colors"
                 >
-                  #terms (In-App Checkbox)
+                  Terms
                 </a>
                 <a
                   href="#privacy"
-                  className="px-3 py-1.5 rounded-lg bg-white border border-[#DDE3DF] text-[#0C4F33] font-semibold hover:border-[#0C4F33] transition-colors"
+                  className="px-3 py-1.5 rounded-md bg-background border border-border text-muted-foreground font-semibold hover:border-primary hover:text-primary transition-colors"
                 >
-                  #privacy (Play Console)
+                  Privacy
                 </a>
                 <a
                   href="#subscriptions"
-                  className="px-3 py-1.5 rounded-lg bg-white border border-[#DDE3DF] text-[#0C4F33] font-semibold hover:border-[#0C4F33] transition-colors"
+                  className="px-3 py-1.5 rounded-md bg-background border border-border text-muted-foreground font-semibold hover:border-primary hover:text-primary transition-colors"
                 >
-                  #subscriptions (3-Day Trial)
+                  Subscriptions
                 </a>
                 <a
                   href="#data-safety"
-                  className="px-3 py-1.5 rounded-lg bg-white border border-[#DDE3DF] text-[#0C4F33] font-semibold hover:border-[#0C4F33] transition-colors"
+                  className="px-3 py-1.5 rounded-md bg-background border border-border text-muted-foreground font-semibold hover:border-primary hover:text-primary transition-colors"
                 >
-                  #data-safety (Play Form)
+                  Data safety
                 </a>
               </div>
             </div>
