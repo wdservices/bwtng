@@ -39,6 +39,13 @@
     --primary: 221 100% 55%;
     --primary-foreground: 0 0% 100%;
     --studio-violet: 249 100% 77%;
+    --eventdesk-green: 151 55% 43%;
+    --eventdesk-green-deep: 153 58% 18%;
+    --eventdesk-green-soft: 151 40% 13%;
+    --eventdesk-canvas: 222 36% 7%;
+    --eventdesk-surface: 222 34% 10%;
+    --eventdesk-line: 215 24% 19%;
+    --eventdesk-soft: 221 34% 13%;
 
     --secondary: 222 47% 14%;
     --secondary-foreground: 210 40% 92%;
@@ -97,6 +104,83 @@
 }
 
 @layer utilities {
+  .eventdesk-hero {
+    background:
+      linear-gradient(115deg, hsl(var(--eventdesk-green-deep) / 0.72), transparent 58%),
+      linear-gradient(145deg, hsl(var(--background)), hsl(var(--eventdesk-canvas)) 58%, hsl(var(--eventdesk-green-soft)));
+  }
+
+  .eventdesk-grid {
+    background-image:
+      linear-gradient(hsl(var(--primary) / 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--eventdesk-green) / 0.08) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(to bottom, black, transparent 88%);
+  }
+
+  .eventdesk-page [class~="bg-white"] {
+    background-color: hsl(var(--eventdesk-surface));
+  }
+
+  .eventdesk-page [class~="bg-[#F8FBF9]"] {
+    background-color: hsl(var(--eventdesk-canvas));
+  }
+
+  .eventdesk-page [class~="bg-[#EEE8D6]"] {
+    background-color: hsl(var(--eventdesk-soft));
+  }
+
+  .eventdesk-page [class~="bg-[#EEE8D6]/50"] {
+    background-color: hsl(var(--eventdesk-soft) / 0.72);
+  }
+
+  .eventdesk-page [class~="bg-[#0C4F33]"] {
+    background-color: hsl(var(--eventdesk-green-deep));
+  }
+
+  .eventdesk-page [class~="bg-[#0E472F]"] {
+    background-color: hsl(var(--eventdesk-green-soft));
+  }
+
+  .eventdesk-page [class~="bg-[#0A3824]"] {
+    background-color: hsl(var(--eventdesk-canvas));
+  }
+
+  .eventdesk-page [class~="bg-[#E8AA4E]"] {
+    background-color: hsl(var(--primary));
+  }
+
+  .eventdesk-page [class~="text-[#0D1F16]"],
+  .eventdesk-page [class~="text-[#143525]"],
+  .eventdesk-page [class~="text-[#301D0D]"] {
+    color: hsl(var(--foreground));
+  }
+
+  .eventdesk-page [class~="text-[#5A675C]"] {
+    color: hsl(var(--muted-foreground));
+  }
+
+  .eventdesk-page [class~="text-[#0C4F33]"] {
+    color: hsl(var(--eventdesk-green));
+  }
+
+  .eventdesk-page [class~="text-[#E8AA4E]"] {
+    color: hsl(var(--primary));
+  }
+
+  .eventdesk-page [class~="text-[#FBF8F1]"],
+  .eventdesk-page [class~="text-white"] {
+    color: hsl(var(--foreground));
+  }
+
+  .eventdesk-page [class~="border-[#DDE3DF]"] {
+    border-color: hsl(var(--eventdesk-line));
+  }
+
+  .eventdesk-page [class~="border-[#0C4F33]"] {
+    border-color: hsl(var(--eventdesk-green) / 0.42);
+  }
+
   .glass-card {
     background-color: hsl(222, 47%, 10%);
     border: 1px solid hsl(222, 30%, 16%);
