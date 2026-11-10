@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import {
@@ -203,52 +204,150 @@ const Portfolio: React.FC = () => {
                       className="group flex flex-col justify-between rounded-2xl bg-card border border-border/80 hover:border-primary/40 shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all duration-300 overflow-hidden hover:-translate-y-1"
                     >
                       {/* Top Visual or Banner */}
-                      <div className="relative aspect-[16/9] w-full bg-muted/40 overflow-hidden border-b border-border/60">
-                        {product.image ? (
-                          <img
-                            src={product.image}
-                            alt={product.name}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                            loading="lazy"
-                          />
-                        ) : (
-                          <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-br from-card via-background to-muted/20">
-                            {product.logo ? (
-                              <img src={product.logo} alt="" className="w-16 h-16 object-contain mb-2" />
+                      {product.url ? (
+                        product.url.startsWith('/') ? (
+                          <Link to={product.url} className="block relative aspect-[16/9] w-full bg-muted/40 overflow-hidden border-b border-border/60 group/img cursor-pointer">
+                            {product.image ? (
+                              <img
+                                src={product.image}
+                                alt={product.name}
+                                className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500"
+                                loading="lazy"
+                              />
                             ) : (
-                              <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-2">
-                                <Cpu className="w-7 h-7" />
+                              <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-br from-card via-background to-muted/20">
+                                {product.logo ? (
+                                  <img src={product.logo} alt="" className="w-16 h-16 object-contain mb-2" />
+                                ) : (
+                                  <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-2">
+                                    <Cpu className="w-7 h-7" />
+                                  </div>
+                                )}
+                                <span className="text-xs font-mono text-muted-foreground">Bluewaves Innovation Lab</span>
                               </div>
                             )}
-                            <span className="text-xs font-mono text-muted-foreground">Bluewaves Innovation Lab</span>
-                          </div>
-                        )}
 
-                        {/* Status Badge Over Image */}
-                        <div className="absolute top-3 right-3 z-10">
-                          <span
-                            className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold backdrop-blur-md border shadow-sm ${
-                              isLive
-                                ? 'bg-emerald-950/80 text-emerald-400 border-emerald-500/30'
-                                : 'bg-amber-950/80 text-amber-400 border-amber-500/30'
-                            }`}
-                          >
-                            <span
-                              className={`w-1.5 h-1.5 rounded-full ${
-                                isLive ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
-                              }`}
+                            {/* Status Badge Over Image */}
+                            <div className="absolute top-3 right-3 z-10">
+                              <span
+                                className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold backdrop-blur-md border shadow-sm ${
+                                  isLive
+                                    ? 'bg-emerald-950/80 text-emerald-400 border-emerald-500/30'
+                                    : 'bg-amber-950/80 text-amber-400 border-amber-500/30'
+                                }`}
+                              >
+                                <span
+                                  className={`w-1.5 h-1.5 rounded-full ${
+                                    isLive ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
+                                  }`}
+                                />
+                                {isLive ? 'Live Production' : 'In Development'}
+                              </span>
+                            </div>
+
+                            {/* Category Pill Over Image */}
+                            <div className="absolute bottom-3 left-3 z-10">
+                              <span className="px-2.5 py-1 rounded-lg text-[10px] font-medium bg-background/85 border border-border/80 text-foreground backdrop-blur-md">
+                                {product.category}
+                              </span>
+                            </div>
+                          </Link>
+                        ) : (
+                          <a href={product.url} target="_blank" rel="noopener noreferrer" className="block relative aspect-[16/9] w-full bg-muted/40 overflow-hidden border-b border-border/60 group/img cursor-pointer">
+                            {product.image ? (
+                              <img
+                                src={product.image}
+                                alt={product.name}
+                                className="w-full h-full object-cover group-hover/img:scale-105 transition-transform duration-500"
+                                loading="lazy"
+                              />
+                            ) : (
+                              <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-br from-card via-background to-muted/20">
+                                {product.logo ? (
+                                  <img src={product.logo} alt="" className="w-16 h-16 object-contain mb-2" />
+                                ) : (
+                                  <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-2">
+                                    <Cpu className="w-7 h-7" />
+                                  </div>
+                                )}
+                                <span className="text-xs font-mono text-muted-foreground">Bluewaves Innovation Lab</span>
+                              </div>
+                            )}
+
+                            {/* Status Badge Over Image */}
+                            <div className="absolute top-3 right-3 z-10">
+                              <span
+                                className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold backdrop-blur-md border shadow-sm ${
+                                  isLive
+                                    ? 'bg-emerald-950/80 text-emerald-400 border-emerald-500/30'
+                                    : 'bg-amber-950/80 text-amber-400 border-amber-500/30'
+                                }`}
+                              >
+                                <span
+                                  className={`w-1.5 h-1.5 rounded-full ${
+                                    isLive ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
+                                  }`}
+                                />
+                                {isLive ? 'Live Production' : 'In Development'}
+                              </span>
+                            </div>
+
+                            {/* Category Pill Over Image */}
+                            <div className="absolute bottom-3 left-3 z-10">
+                              <span className="px-2.5 py-1 rounded-lg text-[10px] font-medium bg-background/85 border border-border/80 text-foreground backdrop-blur-md">
+                                {product.category}
+                              </span>
+                            </div>
+                          </a>
+                        )
+                      ) : (
+                        <div className="relative aspect-[16/9] w-full bg-muted/40 overflow-hidden border-b border-border/60">
+                          {product.image ? (
+                            <img
+                              src={product.image}
+                              alt={product.name}
+                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                              loading="lazy"
                             />
-                            {isLive ? 'Live Production' : 'In Development'}
-                          </span>
-                        </div>
+                          ) : (
+                            <div className="w-full h-full flex flex-col items-center justify-center p-6 bg-gradient-to-br from-card via-background to-muted/20">
+                              {product.logo ? (
+                                <img src={product.logo} alt="" className="w-16 h-16 object-contain mb-2" />
+                              ) : (
+                                <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center text-primary mb-2">
+                                  <Cpu className="w-7 h-7" />
+                                </div>
+                              )}
+                              <span className="text-xs font-mono text-muted-foreground">Bluewaves Innovation Lab</span>
+                            </div>
+                          )}
 
-                        {/* Category Pill Over Image */}
-                        <div className="absolute bottom-3 left-3 z-10">
-                          <span className="px-2.5 py-1 rounded-lg text-[10px] font-medium bg-background/85 border border-border/80 text-foreground backdrop-blur-md">
-                            {product.category}
-                          </span>
+                          {/* Status Badge Over Image */}
+                          <div className="absolute top-3 right-3 z-10">
+                            <span
+                              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold backdrop-blur-md border shadow-sm ${
+                                isLive
+                                  ? 'bg-emerald-950/80 text-emerald-400 border-emerald-500/30'
+                                  : 'bg-amber-950/80 text-amber-400 border-amber-500/30'
+                              }`}
+                            >
+                              <span
+                                className={`w-1.5 h-1.5 rounded-full ${
+                                  isLive ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400'
+                                }`}
+                              />
+                              {isLive ? 'Live Production' : 'In Development'}
+                            </span>
+                          </div>
+
+                          {/* Category Pill Over Image */}
+                          <div className="absolute bottom-3 left-3 z-10">
+                            <span className="px-2.5 py-1 rounded-lg text-[10px] font-medium bg-background/85 border border-border/80 text-foreground backdrop-blur-md">
+                              {product.category}
+                            </span>
+                          </div>
                         </div>
-                      </div>
+                      )}
 
                       {/* Content Body */}
                       <div className="p-6 flex-1 flex flex-col justify-between">
@@ -259,9 +358,25 @@ const Portfolio: React.FC = () => {
                                 <img src={product.logo} alt="" className="w-full h-full object-contain" />
                               </div>
                             )}
-                            <h3 className="font-display text-lg font-bold text-foreground group-hover:text-primary transition-colors">
-                              {product.name}
-                            </h3>
+                            {product.url ? (
+                              product.url.startsWith('/') ? (
+                                <Link to={product.url} className="group/title">
+                                  <h3 className="font-display text-lg font-bold text-foreground group-hover/title:text-primary transition-colors">
+                                    {product.name}
+                                  </h3>
+                                </Link>
+                              ) : (
+                                <a href={product.url} target="_blank" rel="noopener noreferrer" className="group/title">
+                                  <h3 className="font-display text-lg font-bold text-foreground group-hover/title:text-primary transition-colors">
+                                    {product.name}
+                                  </h3>
+                                </a>
+                              )
+                            ) : (
+                              <h3 className="font-display text-lg font-bold text-foreground group-hover:text-primary transition-colors">
+                                {product.name}
+                              </h3>
+                            )}
                           </div>
 
                           <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed mb-4">
@@ -294,15 +409,25 @@ const Portfolio: React.FC = () => {
                         {/* Card Action Footer */}
                         <div className="pt-4 border-t border-border/60">
                           {product.url ? (
-                            <a
-                              href={product.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center justify-between w-full h-10 px-4 rounded-xl text-xs font-semibold bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground border border-primary/20 transition-all duration-200 group/btn"
-                            >
-                              <span>{product.cta || 'Visit Product'}</span>
-                              <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
-                            </a>
+                            product.url.startsWith('/') ? (
+                              <Link
+                                to={product.url}
+                                className="inline-flex items-center justify-between w-full h-10 px-4 rounded-xl text-xs font-semibold bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground border border-primary/20 transition-all duration-200 group/btn"
+                              >
+                                <span>{product.cta || 'Visit Product'}</span>
+                                <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                              </Link>
+                            ) : (
+                              <a
+                                href={product.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-between w-full h-10 px-4 rounded-xl text-xs font-semibold bg-primary/10 hover:bg-primary text-primary hover:text-primary-foreground border border-primary/20 transition-all duration-200 group/btn"
+                              >
+                                <span>{product.cta || 'Visit Product'}</span>
+                                <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
+                              </a>
+                            )
                           ) : (
                             <div className="inline-flex items-center justify-center w-full h-10 px-4 rounded-xl text-xs font-semibold bg-muted/50 text-muted-foreground border border-border/60 cursor-not-allowed">
                               <span>Active Pipeline · Beta Soon</span>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <!-- Rounded gem icon container -->
+  <rect x="4" y="6" width="48" height="48" rx="14" fill="#0C4F33" />
+  <rect x="4" y="6" width="48" height="48" rx="14" stroke="#2C965D" stroke-opacity="0.3" stroke-width="1.5" />
+  
+  <!-- Lucide Gem Logo Icon inside container -->
+  <g transform="translate(16, 18)" stroke="#FBF8F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M6 3h12l4 6-10 12L2 9z" />
+    <path d="M11 3v18" />
+    <path d="M2 9h20" />
+    <path d="m6 3 5 6" />
+    <path d="m18 3-5 6" />
+  </g>
+  <circle cx="28" cy="20" r="1.5" fill="#E8AA4E" />
+
+  <!-- Typography: EventDesk. -->
+  <text x="64" y="38" font-family="'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#0C4F33" letter-spacing="-0.03em">
+    EventDesk<tspan fill="#E8AA4E">.</tspan>
+  </text>
+</svg>

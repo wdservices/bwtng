@@ -324,7 +324,7 @@ const StackingProjectCard: React.FC<StackingCardProps> = ({ project, index, tota
                 loading="lazy"
                 width={960}
                 height={600}
-                className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
+                className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
               />
             </div>
           </a>
@@ -501,28 +501,86 @@ export const InHouseProducts = () => {
                   </div>
 
                   {/* Compact Image or Icon Preview */}
-                  <div className="aspect-[16/10] rounded-xl overflow-hidden bg-card/60 border border-border/60 mb-5 relative">
-                    {p.image ? (
-                      <img
-                        src={p.image}
-                        alt={`${p.name} preview`}
-                        loading="lazy"
-                        width={640}
-                        height={400}
-                        className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-                      />
+                  {p.url ? (
+                    p.url.startsWith('/') ? (
+                      <Link to={p.url} className="block aspect-[16/10] rounded-xl overflow-hidden bg-card/60 border border-border/60 mb-5 relative cursor-pointer">
+                        {p.image ? (
+                          <img
+                            src={p.image}
+                            alt={`${p.name} preview`}
+                            loading="lazy"
+                            width={640}
+                            height={400}
+                            className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                          />
+                        ) : (
+                          <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center text-muted-foreground">
+                            <ShieldCheck className="w-10 h-10 text-primary mb-2" />
+                            <span className="text-sm font-semibold text-foreground">{p.name}</span>
+                            <span className="text-xs text-muted-foreground">Product Authentication Suite</span>
+                          </div>
+                        )}
+                      </Link>
                     ) : (
-                      <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center text-muted-foreground">
-                        <ShieldCheck className="w-10 h-10 text-primary mb-2" />
-                        <span className="text-sm font-semibold text-foreground">{p.name}</span>
-                        <span className="text-xs text-muted-foreground">Product Authentication Suite</span>
-                      </div>
-                    )}
-                  </div>
+                      <a href={p.url} {...ext} className="block aspect-[16/10] rounded-xl overflow-hidden bg-card/60 border border-border/60 mb-5 relative cursor-pointer">
+                        {p.image ? (
+                          <img
+                            src={p.image}
+                            alt={`${p.name} preview`}
+                            loading="lazy"
+                            width={640}
+                            height={400}
+                            className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                          />
+                        ) : (
+                          <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center text-muted-foreground">
+                            <ShieldCheck className="w-10 h-10 text-primary mb-2" />
+                            <span className="text-sm font-semibold text-foreground">{p.name}</span>
+                            <span className="text-xs text-muted-foreground">Product Authentication Suite</span>
+                          </div>
+                        )}
+                      </a>
+                    )
+                  ) : (
+                    <div className="aspect-[16/10] rounded-xl overflow-hidden bg-card/60 border border-border/60 mb-5 relative">
+                      {p.image ? (
+                        <img
+                          src={p.image}
+                          alt={`${p.name} preview`}
+                          loading="lazy"
+                          width={640}
+                          height={400}
+                          className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                        />
+                      ) : (
+                        <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center text-muted-foreground">
+                          <ShieldCheck className="w-10 h-10 text-primary mb-2" />
+                          <span className="text-sm font-semibold text-foreground">{p.name}</span>
+                          <span className="text-xs text-muted-foreground">Product Authentication Suite</span>
+                        </div>
+                      )}
+                    </div>
+                  )}
 
-                  <h3 className="font-display text-lg sm:text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
-                    {p.name}
-                  </h3>
+                  {p.url ? (
+                    p.url.startsWith('/') ? (
+                      <Link to={p.url} className="block group/title">
+                        <h3 className="font-display text-lg sm:text-xl font-bold text-foreground mb-2 group-hover/title:text-primary transition-colors">
+                          {p.name}
+                        </h3>
+                      </Link>
+                    ) : (
+                      <a href={p.url} {...ext} className="block group/title">
+                        <h3 className="font-display text-lg sm:text-xl font-bold text-foreground mb-2 group-hover/title:text-primary transition-colors">
+                          {p.name}
+                        </h3>
+                      </a>
+                    )
+                  ) : (
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">
+                      {p.name}
+                    </h3>
+                  )}
 
                   <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed line-clamp-3 mb-6">
                     {p.description}
@@ -531,13 +589,22 @@ export const InHouseProducts = () => {
 
                 <div className="pt-4 border-t border-border/60 flex items-center justify-between">
                   {p.url ? (
-                    <a
-                      href={p.url}
-                      {...ext}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:text-primary/80 transition-colors"
-                    >
-                      {p.cta || 'Launch Product'} <ArrowUpRight className="w-3.5 h-3.5" />
-                    </a>
+                    p.url.startsWith('/') ? (
+                      <Link
+                        to={p.url}
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:text-primary/80 transition-colors"
+                      >
+                        {p.cta || 'Launch Product'} <ArrowUpRight className="w-3.5 h-3.5" />
+                      </Link>
+                    ) : (
+                      <a
+                        href={p.url}
+                        {...ext}
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:text-primary/80 transition-colors"
+                      >
+                        {p.cta || 'Launch Product'} <ArrowUpRight className="w-3.5 h-3.5" />
+                      </a>
+                    )
                   ) : (
                     <span className="text-xs text-muted-foreground font-mono">Private Beta</span>
                   )}

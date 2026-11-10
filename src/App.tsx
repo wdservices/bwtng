@@ -44,6 +44,7 @@ import AcademyRegister from '@/page-content/AcademyRegister';
 import AcademyCohorts from '@/admin/pages/AcademyCohorts';
 import AcademyRegistrations from '@/admin/pages/AcademyRegistrations';
 import ShipItRight from '@/page-content/ShipItRight';
+import EventDesk from '@/page-content/EventDesk';
 
 const queryClient = new QueryClient();
 
@@ -79,6 +80,7 @@ function App() {
   <Route path="/academy/payment" element={<AcademyPayment />} />
   <Route path="/academy/payment/success" element={<AcademyPaymentSuccess />} />
               <Route path="/ship-it-right" element={<ShipItRight />} />
+              <Route path="/eventdesk" element={<EventDesk />} />
               {/* Admin routes */}
               <Route path="/admin/login" element={<AdminLogin />} />
               <Route path="/admin" element={<AdminDashboard><Dashboard apps={ADMIN_PRODUCTS} /></AdminDashboard>} />

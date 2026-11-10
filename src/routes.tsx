@@ -34,6 +34,7 @@ import { ADMIN_PRODUCTS } from '@/page-content/AdminDashboard'
 import AcademyCohorts from '@/admin/pages/AcademyCohorts'
 import AcademyRegistrations from '@/admin/pages/AcademyRegistrations'
 import ShipItRight from '@/page-content/ShipItRight'
+import EventDesk from '@/page-content/EventDesk'
 
 export const routes: RouteRecord[] = [
   {
@@ -64,6 +65,7 @@ export const routes: RouteRecord[] = [
       { path: '/academy/payment', element: <AcademyPayment /> },
       { path: '/academy/payment/success', element: <AcademyPaymentSuccess /> },
       { path: '/ship-it-right', element: <ShipItRight /> },
+      { path: '/eventdesk', element: <EventDesk /> },
       { path: '/admin/login', element: <AdminLogin /> },
       { path: '/admin', element: <AdminDashboard><Dashboard apps={ADMIN_PRODUCTS} /></AdminDashboard> },
       { path: '/admin/blog', element: <AdminDashboard><BlogAdmin /></AdminDashboard> },

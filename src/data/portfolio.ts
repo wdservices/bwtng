@@ -187,13 +187,16 @@ export const products: Product[] = [
   {
     slug: 'eventdesk',
     name: 'EventDesk',
-    category: 'Event Operations & Smart Ticketing',
+    category: 'Event Planning & Vendor Marketplace',
+    url: '/eventdesk',
     description:
-      'A full-lifecycle event management application supporting ticket sales, seat tier allocation, attendee check-in QR scanning, and automated broadcast updates.',
-    cta: 'In Development',
-    status: 'in-development',
-    tags: ['Event Management', 'QR Ticket Scanner', 'Tiered Pricing', 'Guest Coordination'],
-    metrics: 'In Development · Gate QR Verification & Analytics',
+      'A unified event-management workspace for event planners and vendors to build category budgets, track live spend alerts, discover vetted vendors, and connect directly on WhatsApp.',
+    cta: 'Explore EventDesk',
+    status: 'live',
+    image: '/image/work/eventdesk.jpg',
+    logo: '/product-logos/eventdesk.svg',
+    tags: ['Android App', 'Budget Tracking', 'Vendor Directory', 'WhatsApp Direct', 'PDF Reports'],
+    metrics: '3-Day Free Vendor Trials · Google Sign-In · Zero Trackers',
   },
 ];
 

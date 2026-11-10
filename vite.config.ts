@@ -132,6 +132,7 @@ export default defineConfig({
       '/digital-marketing', '/digital-tools', '/ai-services',
       '/ai-builder-academy', '/academy/register',
       '/ship-it-right',
+      '/eventdesk',
       ...blogSlugs,
     ],
   },

@@ -67,9 +67,11 @@ const Header = () => {
 
           {/* Zone 3: 1 primary CTA action */}
           <div className="hidden md:flex items-center gap-3 shrink-0">
-            <Button asChild size="sm" className="rounded-full px-6 font-semibold bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 transition-all hover:scale-[1.02]">
-              <a href="/#start">Start a Project</a>
-            </Button>
+            {location.pathname !== '/eventdesk' && (
+              <Button asChild size="sm" className="rounded-full px-6 font-semibold bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 transition-all hover:scale-[1.02]">
+                <a href="/#start">Start a Project</a>
+              </Button>
+            )}
           </div>
 
           {/* Mobile menu button with 44px touch target */}
@@ -117,11 +119,13 @@ const Header = () => {
               <span>Sankofa 3D Museum</span>
               <ArrowUpRight className="w-4 h-4 text-primary" />
             </a>
-            <div className="pt-2 px-1">
-              <Button asChild className="w-full h-11 rounded-xl font-semibold bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20" onClick={() => setIsMenuOpen(false)}>
-                <a href="/#start">Start a Project</a>
-              </Button>
-            </div>
+            {location.pathname !== '/eventdesk' && (
+              <div className="pt-2 px-1">
+                <Button asChild className="w-full h-11 rounded-xl font-semibold bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20" onClick={() => setIsMenuOpen(false)}>
+                  <a href="/#start">Start a Project</a>
+                </Button>
+              </div>
+            )}
           </nav>
         )}
       </div>
