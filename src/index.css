@@ -118,6 +118,69 @@
     mask-image: linear-gradient(to bottom, black, transparent 88%);
   }
 
+  .eventdesk-page [class~="bg-white"] {
+    background-color: hsl(var(--eventdesk-surface));
+  }
+
+  .eventdesk-page [class~="bg-[#F8FBF9]"] {
+    background-color: hsl(var(--eventdesk-canvas));
+  }
+
+  .eventdesk-page [class~="bg-[#EEE8D6]"] {
+    background-color: hsl(var(--eventdesk-soft));
+  }
+
+  .eventdesk-page [class~="bg-[#EEE8D6]/50"] {
+    background-color: hsl(var(--eventdesk-soft) / 0.72);
+  }
+
+  .eventdesk-page [class~="bg-[#0C4F33]"] {
+    background-color: hsl(var(--eventdesk-green-deep));
+  }
+
+  .eventdesk-page [class~="bg-[#0E472F]"] {
+    background-color: hsl(var(--eventdesk-green-soft));
+  }
+
+  .eventdesk-page [class~="bg-[#0A3824]"] {
+    background-color: hsl(var(--eventdesk-canvas));
+  }
+
+  .eventdesk-page [class~="bg-[#E8AA4E]"] {
+    background-color: hsl(var(--primary));
+  }
+
+  .eventdesk-page [class~="text-[#0D1F16]"],
+  .eventdesk-page [class~="text-[#143525]"],
+  .eventdesk-page [class~="text-[#301D0D]"] {
+    color: hsl(var(--foreground));
+  }
+
+  .eventdesk-page [class~="text-[#5A675C]"] {
+    color: hsl(var(--muted-foreground));
+  }
+
+  .eventdesk-page [class~="text-[#0C4F33]"] {
+    color: hsl(var(--eventdesk-green));
+  }
+
+  .eventdesk-page [class~="text-[#E8AA4E]"] {
+    color: hsl(var(--primary));
+  }
+
+  .eventdesk-page [class~="text-[#FBF8F1]"],
+  .eventdesk-page [class~="text-white"] {
+    color: hsl(var(--foreground));
+  }
+
+  .eventdesk-page [class~="border-[#DDE3DF]"] {
+    border-color: hsl(var(--eventdesk-line));
+  }
+
+  .eventdesk-page [class~="border-[#0C4F33]"] {
+    border-color: hsl(var(--eventdesk-green) / 0.42);
+  }
+
   .glass-card {
     background-color: hsl(222, 47%, 10%);
     border: 1px solid hsl(222, 30%, 16%);
