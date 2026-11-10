@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /eventdesk
 Disallow: /admin/
 
 # AI Search & LLM Discovery Crawlers

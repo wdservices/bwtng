@@ -430,4 +430,34 @@
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://www.bwtng.live/blog/event-budget-breakdown-template</loc>
+    <lastmod>2026-11-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.bwtng.live/blog/event-budget-estimates-vs-actuals</loc>
+    <lastmod>2026-11-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.bwtng.live/blog/event-budgeting-mistakes-profit-margins</loc>
+    <lastmod>2026-11-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.bwtng.live/blog/event-proposal-client-report-template</loc>
+    <lastmod>2026-11-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.bwtng.live/blog/event-planning-workspace-spreadsheets-vs-apps</loc>
+    <lastmod>2026-11-10</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>

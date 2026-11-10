@@ -17,6 +17,7 @@
 5. **Asemi**: Cloud ERP and business management system for inventory, invoicing, employee records, and multi-location retail operations.
 6. **Drafta**: Next-generation developer staging and documentation engine. (https://drafta.bwtng.live/)
 7. **Ship It Right**: Practical production readiness guide and checklist by Gospel Ononwi covering security, performance, scalability, SEO, legal, and payments for vibe-built applications. (https://www.bwtng.live/ship-it-right)
+8. **EventDesk**: Full-lifecycle event operations workspace for budgets, line-item estimates vs. actuals, spend alerts, and client reports, built for weddings, parties, burials, and corporate functions. (https://www.bwtng.live/eventdesk)
 
 ## Professional Services
 - **Web Development**: Custom web applications, SaaS platforms, enterprise portals built with React, Vite, TypeScript, Next.js, and Node.js. (https://www.bwtng.live/web-development)
@@ -41,5 +42,6 @@
 - Client Testimonials: https://www.bwtng.live/testimonials
 - Frequently Asked Questions: https://www.bwtng.live/faqs
 - Engineering Blog: https://www.bwtng.live/blog
+- EventDesk Product Page: https://www.bwtng.live/eventdesk
 - Contact & Inquiries: https://www.bwtng.live/contact
 - Sitemap XML: https://www.bwtng.live/sitemap.xml
