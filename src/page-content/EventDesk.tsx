@@ -295,36 +295,66 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
                 </div>
               </div>
 
-              <div className="lg:col-span-6">
-                <div className="relative mx-auto max-w-[650px]">
-                  <div className="absolute -inset-5 rounded-[2rem] bg-primary/10 blur-2xl" aria-hidden="true" />
-                  <div className="relative overflow-hidden border border-border/80 bg-card/80 p-2 shadow-2xl shadow-black/30">
-                    <img
-                      src="/image/work/eventdesk.jpg"
-                      alt="EventDesk app preview showing event planning tools"
-                      className="aspect-[1.45] w-full object-cover object-center"
-                      loading="eager"
-                      width={1200}
-                      height={750}
-                    />
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-t border-border px-4 py-4 sm:px-5">
-                      <div className="flex items-center gap-3">
-                        <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/12 text-primary">
-                          <WandSparkles className="h-4 w-4" />
-                        </div>
-                        <div>
-                          <div className="text-sm font-semibold text-foreground">One view, every moving part</div>
-                          <div className="text-xs text-muted-foreground">Budgets · vendors · checklists · reports</div>
-                        </div>
+              <div className="lg:col-span-6 flex justify-center py-4 lg:py-0">
+                <div className="group relative mx-auto w-full max-w-[260px] sm:max-w-[285px] lg:max-w-[295px] xl:max-w-[310px]">
+                  {/* Multi-layered ambient background glow & realistic floor shadow */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute -inset-6 sm:-inset-8 rounded-full bg-gradient-to-tr from-primary/35 via-emerald-500/25 to-teal-400/15 blur-3xl opacity-60 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700 pointer-events-none"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute -bottom-8 inset-x-6 h-12 bg-black/80 blur-xl rounded-full scale-90 group-hover:scale-100 group-hover:translate-y-2 group-hover:opacity-90 transition-all duration-700 pointer-events-none"
+                  />
+
+                  {/* Floating Device Container with Smooth Hover Lift & Dynamic Tilt */}
+                  <div className="relative transform -rotate-1 group-hover:rotate-0 transition-all duration-700 ease-out group-hover:-translate-y-3 group-hover:scale-[1.02]">
+                    {/* Sleek Smartphone Chassis Bezel */}
+                    <div className="relative rounded-[2.6rem] p-[7px] sm:p-2 bg-gradient-to-b from-neutral-700/80 via-neutral-900 to-black ring-1 ring-white/20 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.85),0_0_25px_rgba(16,185,129,0.2)] group-hover:shadow-[0_35px_80px_-12px_rgba(0,0,0,0.9),0_0_40px_rgba(16,185,129,0.35)] transition-shadow duration-700">
+                      
+                      {/* Top Dynamic Island / Camera Notch */}
+                      <div
+                        aria-hidden="true"
+                        className="absolute top-3 left-1/2 -translate-x-1/2 w-20 h-3.5 bg-black rounded-full z-30 flex items-center justify-end pr-2 pointer-events-none ring-1 ring-white/10"
+                      >
+                        <div className="w-1.5 h-1.5 rounded-full bg-[#1c2c38] ring-1 ring-white/10" />
                       </div>
-                      <span className="inline-flex items-center gap-2 text-xs font-medium text-muted-foreground">
-                        <span className="h-2 w-2 rounded-full bg-primary" /> Made for real-world planning
-                      </span>
+
+                      {/* Screen with Gloss Glare and Rounded Display Corners */}
+                      <div className="relative overflow-hidden rounded-[2.15rem] bg-black border border-white/10">
+                        <img
+                          src="/assets/aistudio/AISelect_20261110_164045_EventDesk_f61c37c6.jpg"
+                          alt="EventDesk mobile application interface showing event categories and planning tools"
+                          className="w-full h-auto object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                          loading="eager"
+                          width={1055}
+                          height={2075}
+                        />
+
+                        {/* Interactive Light Reflection / Diagonal Glare Sweep */}
+                        <div
+                          aria-hidden="true"
+                          className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out pointer-events-none"
+                        />
+                      </div>
                     </div>
-                  </div>
-                  <div className="absolute -bottom-5 -left-4 hidden items-center gap-3 border border-border bg-card px-4 py-3 shadow-xl sm:flex">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10 text-primary"><Check className="h-4 w-4" /></span>
-                    <span className="text-xs font-semibold text-foreground">Clear plans. Confident delivery.</span>
+
+                    {/* Sleek Floating Chip (Top Right) */}
+                    <div className="absolute -top-3 -right-3 hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-card/95 backdrop-blur-md border border-border/80 shadow-xl shadow-black/40 text-[11px] font-semibold text-foreground transition-all duration-500 group-hover:translate-x-1 group-hover:-translate-y-1">
+                      <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
+                      <span>Android App</span>
+                    </div>
+
+                    {/* Sleek Floating Chip (Bottom Left) */}
+                    <div className="absolute -bottom-4 -left-4 hidden sm:flex items-center gap-2 px-3.5 py-2 rounded-xl bg-card/95 backdrop-blur-md border border-border/80 shadow-2xl shadow-black/40 text-xs font-semibold text-foreground transition-all duration-500 group-hover:-translate-x-1 group-hover:translate-y-1">
+                      <div className="flex h-6 w-6 items-center justify-center rounded-lg bg-primary/15 text-primary">
+                        <Check className="h-3.5 w-3.5 stroke-[2.5]" />
+                      </div>
+                      <div className="leading-tight">
+                        <div className="text-[11px] text-foreground font-bold">100% Free Planner</div>
+                        <div className="text-[10px] text-muted-foreground font-normal">Zero ads · Zero trackers</div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
