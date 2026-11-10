@@ -3,11 +3,12 @@ import { Head as Helmet } from 'vite-react-ssg';
 import {
   Shield, Check, ArrowRight, Lock, FileText,
   Mail, ExternalLink, Copy, CheckCheck,
-  ChevronRight, Sparkles, Store, Calendar,
+  ChevronRight, Sparkles, Store, Calendar, WandSparkles, ArrowDown,
   ArrowUpRight, ChevronDown, CheckCircle2
 } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { Button } from '@/components/ui/button';
 
 // EventDesk Gem Logo Mark
 const GemMark: React.FC<{ className?: string; size?: number }> = ({ className = '', size = 24 }) => (
@@ -39,7 +40,7 @@ const GooglePlayButton: React.FC<{ className?: string; size?: 'sm' | 'md' | 'lg'
       href="https://play.google.com/store/apps/details?id=com.eventdesk.bwtng"
       target="_blank"
       rel="noopener noreferrer"
-      className={`inline-flex items-center gap-3 bg-[#071A11] hover:bg-[#031109] text-white border border-white/20 rounded-xl ${
+      className={`inline-flex items-center gap-3 bg-card hover:bg-secondary text-foreground border border-border rounded-xl ${
         isSm ? 'px-3.5 py-1.5' : 'px-5 py-2.5 sm:py-3'
       } shadow-lg shadow-black/40 transition-all hover:scale-[1.02] group shrink-0 ${className}`}
     >
@@ -51,10 +52,10 @@ const GooglePlayButton: React.FC<{ className?: string; size?: 'sm' | 'md' | 'lg'
         <path d="M3.609 1.814l6.753 3.844 6.84 3.933-3.409 3.41-10.184-10.187C4.562 2.013 5.762 1.872 6.752 2.436z" fill="#00E676" />
       </svg>
       <div className="flex flex-col text-left leading-none">
-        <span className={`${isSm ? 'text-[8px]' : 'text-[9px]'} uppercase tracking-wider text-white/70 font-mono`}>
+        <span className={`${isSm ? 'text-[8px]' : 'text-[9px]'} uppercase tracking-wider text-muted-foreground font-mono`}>
           GET IT ON
         </span>
-        <span className={`${isSm ? 'text-xs' : 'text-sm sm:text-base'} font-bold tracking-tight text-white mt-0.5`}>
+        <span className={`${isSm ? 'text-xs' : 'text-sm sm:text-base'} font-bold tracking-tight text-foreground mt-0.5`}>
           Google Play
         </span>
       </div>
@@ -118,7 +119,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FBF9] text-[#0D1F16] selection:bg-[#0C4F33] selection:text-[#FBF8F1]">
+    <div className="eventdesk-page min-h-screen bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
       <Helmet>
         <title>EventDesk — Event Planning & Vendor Marketplace | Bluewaves Technology</title>
         <meta
@@ -178,7 +179,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
       <Header />
 
       {/* Sub-Header / Dedicated Sticky Anchor Navigation for EventDesk */}
-      <div className="sticky top-16 z-40 bg-[#0C4F33] text-[#FBF8F1] border-b border-[#2C965D]/30 shadow-md backdrop-blur-md">
+      <div className="sticky top-16 z-40 bg-card/95 text-foreground border-b border-border shadow-md backdrop-blur-xl">
         <div className="container mx-auto px-4 max-w-7xl">
           <div className="flex items-center justify-between h-13 py-2 gap-4 overflow-x-auto no-scrollbar text-xs">
             {/* Left Brand Badge */}
@@ -186,11 +187,11 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
               <div className="w-7 h-7 rounded-lg bg-[#FBF8F1] text-[#0C4F33] flex items-center justify-center font-bold">
                 <GemMark size={16} />
               </div>
-              <span className="font-bold text-sm tracking-tight text-[#FBF8F1]">
-                EventDesk<span className="text-[#E8AA4E]">.</span>
+              <span className="font-bold text-sm tracking-tight text-foreground">
+                EventDesk<span className="text-primary">.</span>
               </span>
-              <span className="hidden sm:inline-block text-[11px] text-[#FBF8F1]/70 font-mono pl-1 border-l border-white/20">
-                Official Legal &amp; Product Hub
+              <span className="hidden sm:inline-block text-[11px] text-muted-foreground font-mono pl-1 border-l border-border">
+                Events, beautifully organised
               </span>
             </div>
 
@@ -198,37 +199,37 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
             <nav className="flex items-center gap-1 sm:gap-2 shrink-0 font-medium">
               <a
                 href="#about"
-                className="px-2.5 py-1.5 rounded-md hover:bg-white/10 text-[#FBF8F1]/90 hover:text-white transition-colors"
+                className="px-2.5 py-1.5 rounded-md hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors"
               >
                 About
               </a>
               <a
                 href="#features"
-                className="px-2.5 py-1.5 rounded-md hover:bg-white/10 text-[#FBF8F1]/90 hover:text-white transition-colors"
+                className="px-2.5 py-1.5 rounded-md hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors"
               >
                 Features
               </a>
               <a
                 href="#subscriptions"
-                className="px-2.5 py-1.5 rounded-md hover:bg-white/10 text-[#FBF8F1]/90 hover:text-white transition-colors"
+                className="px-2.5 py-1.5 rounded-md hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors"
               >
                 Subscriptions
               </a>
               <a
                 href="#terms"
-                className="px-2.5 py-1.5 rounded-md bg-[#FBF8F1]/10 text-[#E8AA4E] font-semibold hover:bg-[#FBF8F1]/20 transition-colors"
+                className="px-2.5 py-1.5 rounded-md bg-primary/10 text-primary font-semibold hover:bg-primary/15 transition-colors"
               >
                 Terms
               </a>
               <a
                 href="#privacy"
-                className="px-2.5 py-1.5 rounded-md bg-[#FBF8F1]/10 text-[#E8AA4E] font-semibold hover:bg-[#FBF8F1]/20 transition-colors"
+                className="px-2.5 py-1.5 rounded-md bg-primary/10 text-primary font-semibold hover:bg-primary/15 transition-colors"
               >
                 Privacy
               </a>
               <a
                 href="#data-safety"
-                className="px-2.5 py-1.5 rounded-md hover:bg-white/10 text-[#FBF8F1]/90 hover:text-white transition-colors"
+                className="px-2.5 py-1.5 rounded-md hover:bg-secondary text-muted-foreground hover:text-foreground transition-colors"
               >
                 Data Safety
               </a>
