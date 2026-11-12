@@ -110,7 +110,7 @@ Built for trust:
 • Sign in with Google — no passwords to remember
 • Automatic sign-out after 30 minutes for your security
 • No ads. No trackers. Your data is never sold.
-• Free to start — vendors get a 3-day trial
+• Free to start — vendors get a 30-day trial
 
 A product from Bluewaves Technology and Software Development — www.bwtng.live`;
     navigator.clipboard?.writeText(text);
@@ -441,7 +441,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
                 </div>
                 <h3 className="font-bold text-base text-[#0D1F16] mb-2">Instant Reach for Vendors</h3>
                 <p className="text-xs sm:text-sm text-[#5A675C] leading-relaxed">
-                  Publish packages, pricing, and visual portfolios to a curated directory of active planners. Start with a free 3-day trial and receive direct client WhatsApp chats.
+                  Publish packages, pricing, and visual portfolios to a curated directory of active planners. Start with a free 30-day trial and receive direct client WhatsApp chats.
                 </p>
               </div>
 
@@ -604,7 +604,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
                       <Check className="w-3 h-3 stroke-[3]" />
                     </span>
                     <div>
-                      <strong>3-Day Free Trial:</strong> Full directory visibility for 3 days upon shop creation without upfront commitment.
+                      <strong>30-Day Free Trial:</strong> Full directory visibility for 30 days upon shop creation without upfront commitment.
                     </div>
                   </li>
                 </ul>
@@ -680,7 +680,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
         </section>
 
         {/* ============================================================
-            5. SUBSCRIPTIONS SUMMARY (§4 UPDATED TO 3-DAY TRIAL)
+            5. SUBSCRIPTIONS SUMMARY (§4: 30-DAY TRIAL — matches SUBSCRIPTION_DAYS=30 in app)
         ============================================================ */}
         <section id="subscriptions" className="py-16 sm:py-20 bg-[#EEE8D6]/50 border-t border-[#DDE3DF]">
           <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
@@ -689,7 +689,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
                 04. Vendor Shop Subscriptions
               </span>
               <h2 className="text-2xl sm:text-4xl font-extrabold text-[#0D1F16] tracking-tight mt-1 mb-3">
-                3 days Trial &amp; Active Directory Visibility
+                30 days Trial &amp; Active Directory Visibility
               </h2>
               <p className="text-[#5A675C] text-sm sm:text-base leading-relaxed">
                 Clear, upfront commercial terms without hidden charges or surprising auto-renewals.
@@ -700,11 +700,11 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
               <div className="p-6 rounded-2xl bg-white border border-[#DDE3DF] shadow-sm">
                 <h3 className="font-bold text-lg text-[#0D1F16] mb-3 flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#2C965D]" />
-                  3 days Trial &amp; Active Directory Visibility
+                  30 days Trial &amp; Active Directory Visibility
                 </h3>
                 <ul className="space-y-3 text-xs sm:text-sm text-[#5A675C] leading-relaxed">
                   <li>
-                    &bull; <strong>Creating a shop is 100% free.</strong> Every new vendor shop starts with a <strong>3-day trial</strong>, during which it is publicly listed in the vendor directory.
+                    &bull; <strong>Creating a shop is 100% free.</strong> Every new vendor shop starts with a <strong>30-day trial</strong>, during which it is publicly listed in the vendor directory.
                   </li>
                   <li>
                     &bull; After the trial, a shop needs an active subscription to remain publicly visible to planners and other users.
@@ -827,7 +827,7 @@ A product from Bluewaves Technology and Software Development — www.bwtng.live`
               <div>
                 <h3 className="text-base sm:text-lg font-bold text-[#0C4F33] mb-2">4. Subscriptions (Vendor Shops)</h3>
                 <p>
-                  <strong>4.1. Free 3-Day Trial:</strong> Creating a vendor shop is free and starts with a 3-day trial. During the trial,
+                  <strong>4.1. Free 30-Day Trial:</strong> Creating a vendor shop is free and starts with a 30-day trial. During the trial,
                   your shop is publicly visible in the vendor directory.
                 </p>
                 <p className="mt-2">
@@ -1439,7 +1439,7 @@ Built for trust:
 • Sign in with Google — no passwords to remember
 • Automatic sign-out after 30 minutes for your security
 • No ads. No trackers. Your data is never sold.
-• Free to start — vendors get a 3-day trial
+• Free to start — vendors get a 30-day trial
 
 A product from Bluewaves Technology and Software Development — www.bwtng.live`}
                       </div>

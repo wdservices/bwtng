@@ -196,7 +196,7 @@ export const products: Product[] = [
     image: '/image/work/eventdesk.jpg',
     logo: '/product-logos/eventdesk.svg',
     tags: ['Android App', 'Budget Tracking', 'Vendor Directory', 'WhatsApp Direct', 'PDF Reports'],
-    metrics: '3-Day Free Vendor Trials · Google Sign-In · Zero Trackers',
+    metrics: '30-Day Free Vendor Trials · Google Sign-In · Zero Trackers',
   },
 ];
 
