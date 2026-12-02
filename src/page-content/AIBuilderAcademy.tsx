@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { Button } from '@/components/ui/button';
 import {
   Accordion,
   AccordionContent,
@@ -165,7 +166,7 @@ const FAQS = [
 
 export default function AIBuilderAcademy() {
   return (
-    <main className="min-h-screen bg-background text-foreground selection:bg-emerald-500/20 selection:text-emerald-200">
+    <main className="academy-page min-h-screen bg-background text-foreground selection:bg-primary/20 selection:text-primary-foreground">
       <Helmet>
         <title>The Zero-Cost AI Stack Masterclass | AI Builder Academy</title>
         <meta
@@ -206,86 +207,75 @@ export default function AIBuilderAcademy() {
       <Header />
 
       {/* 1. HERO */}
-      <section className="relative pt-28 pb-20 sm:pt-36 sm:pb-24 overflow-hidden">
+      <section className="relative overflow-hidden border-b border-border/70 pt-28 pb-24 sm:pt-36 sm:pb-28">
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 top-0 h-[520px] pointer-events-none opacity-45"
-          style={{
-            background:
-              'radial-gradient(60% 60% at 75% 15%, rgba(16, 185, 129, 0.14), transparent 70%), radial-gradient(50% 50% at 15% 20%, rgba(37, 99, 235, 0.18), transparent 70%)',
-          }}
+          className="academy-hero-light absolute inset-x-0 top-0 h-[560px] pointer-events-none"
         />
 
-        <div className="container relative mx-auto px-6 max-w-6xl">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div className="container relative mx-auto px-4 sm:px-6 max-w-7xl">
+          <div className="grid lg:grid-cols-12 gap-12 xl:gap-16 items-center">
             {/* Left column: Headline & CTA */}
             <motion.div
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45 }}
-              className="lg:col-span-7"
+              className="lg:col-span-7 lg:pr-4"
             >
-              <p className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.16em] uppercase text-emerald-400 mb-5">
-                <span className="h-2 w-2 bg-emerald-400 rotate-45 inline-block" aria-hidden="true" />
+              <p className="inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.16em] uppercase text-primary mb-6">
+                <span className="h-2 w-2 bg-primary rotate-45 inline-block" aria-hidden="true" />
                 Live Masterclass · Saturday, Dec 12
               </p>
 
-              <h1 className="font-display font-bold tracking-tight text-foreground text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.06] mb-6">
+              <h1 className="font-display font-bold text-foreground text-4xl sm:text-5xl lg:text-6xl leading-[1.04] mb-6">
                 Stop Paying for AI.{' '}
-                <span className="bg-gradient-to-r from-emerald-300 via-primary to-blue-300 bg-clip-text text-transparent">
+                <span className="text-primary">
                   Start Stacking It.
                 </span>
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-7">
+              <p className="text-base sm:text-lg text-muted-foreground leading-relaxed max-w-xl mb-8">
                 Join the live Zero-Cost AI Stack Masterclass and learn how to set up over 500
                 million AI tokens a month using free-tier and open-source models. No subscription.
                 Step by step, on screen.
               </p>
 
               {/* Details row (hairline editorial metadata, zero pills) */}
-              <div className="border-y border-white/10 py-3.5 mb-8 text-xs sm:text-sm text-slate-300 flex flex-wrap items-center gap-x-3 gap-y-2">
-                <span className="inline-flex items-center gap-1.5 text-white font-medium">
-                  <Video className="w-3.5 h-3.5 text-emerald-400" />
+              <div className="border-y border-border py-4 mb-8 text-xs sm:text-sm text-muted-foreground flex flex-wrap items-center gap-x-4 gap-y-3">
+                <span className="inline-flex items-center gap-1.5 text-foreground font-medium">
+                  <Video className="w-3.5 h-3.5 text-primary" />
                   Live online
                 </span>
-                <span className="text-slate-600" aria-hidden="true">·</span>
+                <span className="text-border" aria-hidden="true">·</span>
                 <span className="inline-flex items-center gap-1.5">
                   <CalendarDays className="w-3.5 h-3.5 text-primary" />
                   Saturday, December 12
                 </span>
-                <span className="text-slate-600" aria-hidden="true">·</span>
+                <span className="text-border" aria-hidden="true">·</span>
                 <span className="inline-flex items-center gap-1.5">
                   <Clock className="w-3.5 h-3.5 text-primary" />
                   {EVENT_TIME}
                 </span>
-                <span className="text-slate-600" aria-hidden="true">·</span>
+                <span className="text-border" aria-hidden="true">·</span>
                 <span>{EVENT_DURATION}</span>
                 <span className="text-slate-600" aria-hidden="true">·</span>
-                <span className="text-emerald-300 font-medium">Replay access included</span>
+                <span className="text-primary font-medium">Replay access included</span>
               </div>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-5">
-                <a
-                  href={SELAR_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2.5 min-h-[3.25rem] px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm sm:text-base transition-all shadow-[0_10px_30px_-8px_rgba(16,185,129,0.55)]"
-                >
-                  <span>Reserve My Seat — $25 / ₦25,000</span>
-                  <ArrowRight className="w-4 h-4 shrink-0" />
-                </a>
+                <Button asChild size="lg" className="min-h-13 bg-primary text-primary-foreground shadow-lg shadow-primary/20">
+                  <a href={SELAR_LINK} target="_blank" rel="noopener noreferrer">
+                    Reserve My Seat — $25 / ₦25,000 <ArrowRight className="w-4 h-4" />
+                  </a>
+                </Button>
 
-                <a
-                  href="#what-youll-learn"
-                  className="inline-flex items-center justify-center gap-2 min-h-[3.25rem] px-6 py-3.5 rounded-xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.07] hover:border-white/25 text-slate-100 font-semibold text-sm sm:text-base transition-all"
-                >
-                  See What You&apos;ll Learn
-                </a>
+                <Button asChild size="lg" variant="outline" className="min-h-13 border-border bg-background/50 text-foreground">
+                  <a href="#what-youll-learn">See What You&apos;ll Learn</a>
+                </Button>
               </div>
 
-              <p className="text-sm text-slate-400">
-                <span className="text-slate-200 font-medium">My own dashboard:</span> 530.3M tokens
+              <p className="text-sm text-muted-foreground">
+                <span className="text-foreground font-medium">My own dashboard:</span> 530.3M tokens
                 remaining of a 531M monthly budget.
               </p>
             </motion.div>
@@ -397,20 +387,20 @@ export default function AIBuilderAcademy() {
       </section>
 
       {/* 2. THE PROBLEM AND WHAT YOU GET */}
-      <section className="py-20 border-t border-border/60">
-        <div className="container mx-auto px-6 max-w-6xl">
+      <section className="py-24 border-t border-border/60">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
           <div className="max-w-3xl mb-12">
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">
               AI is getting expensive. Your setup doesn&apos;t have to be.
             </h2>
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
               Subscriptions, usage caps and surprise bills push builders to quit before they
               finish. Free-tier and open-source models can carry real projects when they are set up
               and routed properly. This class shows the exact setup.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {WHAT_YOU_GET.map((item, idx) => (
               <motion.div
                 key={item.title}
@@ -418,11 +408,11 @@ export default function AIBuilderAcademy() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: idx * 0.04 }}
-                className="p-6 rounded-2xl bg-card border border-border hover:border-emerald-400/35 transition-colors"
+                className="p-6 sm:p-7 rounded-xl bg-card border border-border hover:border-primary/40 transition-colors"
               >
                 <div className="flex items-center justify-between mb-5">
-                  <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-400/25 flex items-center justify-center">
-                    <item.icon className="w-5 h-5 text-emerald-400" />
+                  <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/25 flex items-center justify-center">
+                    <item.icon className="w-5 h-5 text-primary" />
                   </div>
                   <span className="font-mono text-xs text-slate-500">{item.num}</span>
                 </div>
@@ -437,15 +427,15 @@ export default function AIBuilderAcademy() {
       </section>
 
       {/* 3. WHAT WE COVER LIVE */}
-      <section id="what-youll-learn" className="py-20 border-t border-border/60 scroll-mt-24">
-        <div className="container mx-auto px-6 max-w-6xl">
+      <section id="what-youll-learn" className="py-24 border-t border-border/60 scroll-mt-24">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
           <div className="max-w-2xl mb-12">
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
               What You&apos;ll Learn, Live
             </h2>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-5 mb-8">
+          <div className="grid md:grid-cols-2 gap-6 mb-10">
             {CURRICULUM.map((mod, idx) => (
               <motion.div
                 key={mod.title}
@@ -453,7 +443,7 @@ export default function AIBuilderAcademy() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: idx * 0.04 }}
-                className="flex gap-4 p-6 rounded-2xl bg-card border border-border hover:border-primary/40 transition-colors"
+                className="flex gap-4 p-6 sm:p-7 rounded-xl bg-card border border-border hover:border-primary/40 transition-colors"
               >
                 <div className="shrink-0 flex flex-col items-center">
                   <span className="w-9 h-9 rounded-lg bg-primary/15 border border-primary/30 text-primary font-mono text-xs font-bold flex items-center justify-center">
@@ -464,17 +454,17 @@ export default function AIBuilderAcademy() {
                   <h3 className="font-display text-lg font-bold text-foreground mb-1.5">
                     {mod.title}
                   </h3>
-                  <p className="text-sm text-slate-300 leading-relaxed">{mod.desc}</p>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{mod.desc}</p>
                 </div>
               </motion.div>
             ))}
           </div>
 
-          <div className="p-5 sm:p-6 rounded-2xl border border-emerald-400/25 bg-emerald-500/[0.06] flex flex-col sm:flex-row sm:items-center gap-3">
-            <span className="font-mono text-xs uppercase tracking-wider font-semibold text-emerald-300 shrink-0">
+          <div className="p-5 sm:p-6 rounded-xl border border-primary/25 bg-primary/5 flex flex-col sm:flex-row sm:items-center gap-3">
+            <span className="font-mono text-xs uppercase tracking-wider font-semibold text-primary shrink-0">
               End-of-class bonus
             </span>
-            <p className="text-sm sm:text-base text-slate-200">
+            <p className="text-sm sm:text-base text-foreground">
               Bonus at the end of class: a short look at the AI mastermind community and what comes
               next.
             </p>
@@ -483,23 +473,19 @@ export default function AIBuilderAcademy() {
       </section>
 
       {/* 4. WHO SHOULD JOIN & INSTRUCTOR */}
-      <section className="py-20 border-t border-border/60">
-        <div className="container mx-auto px-6 max-w-6xl space-y-16">
+      <section className="py-24 border-t border-border/60">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl space-y-16">
           {/* Who This Is For */}
           <div>
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-6">
               Who This Is For
             </h2>
-            <div className="border-y border-border py-5 flex flex-wrap items-center gap-x-4 gap-y-2.5 text-base sm:text-lg text-slate-200">
-              {AUDIENCE.map((group, idx) => (
-                <React.Fragment key={group}>
-                  <span className="font-medium">{group}</span>
-                  {idx < AUDIENCE.length - 1 && (
-                    <span className="text-emerald-400 select-none" aria-hidden="true">
-                      ·
-                    </span>
-                  )}
-                </React.Fragment>
+            <div className="border-y border-border py-6 flex flex-wrap gap-2.5 sm:gap-3 text-sm sm:text-base text-foreground">
+              {AUDIENCE.map((group) => (
+                <span key={group} className="inline-flex items-center gap-2 border border-border bg-card/70 px-3 py-2 rounded-md font-medium">
+                  <span className="h-1.5 w-1.5 rounded-full bg-primary" aria-hidden="true" />
+                  {group}
+                </span>
               ))}
             </div>
           </div>
@@ -518,29 +504,29 @@ export default function AIBuilderAcademy() {
                 Gospel Ononwi, Software Engineer, AI Product Builder and Founder of Bluewaves
                 Technology.
               </p>
-              <p className="text-slate-300 leading-relaxed mb-4">
+              <p className="text-muted-foreground leading-relaxed mb-4">
                 Gospel builds web apps, AI solutions and business software with React, Node.js,
                 Firebase and AI coding tools, and is the author of Ship It Right. He runs this stack
                 himself every month and teaches it the way he builds: on screen, step by step.
               </p>
-              <p className="text-sm font-semibold text-emerald-400">Learn by building.</p>
+              <p className="text-sm font-semibold text-primary">Learn by building.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* 5. SESSION DETAILS AND PRICING */}
-      <section className="py-20 border-t border-border/60">
-        <div className="container mx-auto px-6 max-w-5xl">
+      <section className="py-24 border-t border-border/60">
+        <div className="container mx-auto px-4 sm:px-6 max-w-7xl">
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-10">
             Reserve Your Seat
           </h2>
 
           <div className="grid lg:grid-cols-12 gap-6 items-stretch">
             {/* Session Details Table */}
-            <div className="lg:col-span-6 rounded-2xl bg-card border border-border p-6 sm:p-8 flex flex-col justify-between">
+            <div className="lg:col-span-6 rounded-xl bg-card border border-border p-6 sm:p-8 flex flex-col justify-between">
               <div>
-                <h3 className="text-xs font-mono uppercase tracking-wider text-slate-400 mb-5">
+                <h3 className="text-xs font-mono uppercase tracking-wider text-muted-foreground mb-5">
                   Session Details
                 </h3>
                 <dl className="divide-y divide-border">
@@ -549,7 +535,7 @@ export default function AIBuilderAcademy() {
                       key={row.label}
                       className="py-3.5 flex items-baseline justify-between gap-4"
                     >
-                      <dt className="text-sm font-medium text-slate-400">{row.label}</dt>
+                      <dt className="text-sm font-medium text-muted-foreground">{row.label}</dt>
                       <dd className="text-sm sm:text-base font-semibold text-foreground text-right">
                         {row.value}
                       </dd>
@@ -560,15 +546,15 @@ export default function AIBuilderAcademy() {
             </div>
 
             {/* Pricing & CTA Card */}
-            <div className="lg:col-span-6 rounded-2xl bg-card border border-emerald-400/35 p-6 sm:p-8 flex flex-col justify-between">
+            <div className="lg:col-span-6 rounded-xl bg-card border border-primary/35 p-6 sm:p-8 flex flex-col justify-between">
               <div>
                 <p className="font-display text-xl sm:text-2xl font-bold text-foreground mb-5">
                   Live seat: $25 / ₦25,000, one-time payment.
                 </p>
                 <ul className="space-y-3 mb-8">
                   {SEAT_INCLUDES.map((item) => (
-                    <li key={item} className="flex items-center gap-3 text-slate-200 text-sm sm:text-base">
-                      <Check className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <li key={item} className="flex items-center gap-3 text-foreground text-sm sm:text-base">
+                      <Check className="w-4 h-4 text-primary shrink-0" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -576,21 +562,17 @@ export default function AIBuilderAcademy() {
               </div>
 
               <div>
-                <a
-                  href={SELAR_LINK}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2.5 h-13 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base transition-all shadow-[0_10px_30px_-8px_rgba(16,185,129,0.5)]"
-                >
-                  <span>Reserve My Seat</span>
-                  <ArrowRight className="w-4 h-4 shrink-0" />
-                </a>
-                <p className="mt-3.5 text-xs sm:text-sm text-slate-400 leading-relaxed">
+                <Button asChild size="lg" className="w-full h-13 bg-primary text-primary-foreground shadow-lg shadow-primary/20">
+                  <a href={SELAR_LINK} target="_blank" rel="noopener noreferrer">
+                    Reserve My Seat <ArrowRight className="w-4 h-4" />
+                  </a>
+                </Button>
+                <p className="mt-3.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">
                   After the live session, the replay will be sold separately at a higher price. Live
                   seats get it included.
                 </p>
                 {REGISTRATION_DEADLINE && (
-                  <p className="mt-2 text-xs text-slate-400">
+                  <p className="mt-2 text-xs text-muted-foreground">
                     Registration closes {REGISTRATION_DEADLINE}.
                   </p>
                 )}
@@ -601,23 +583,23 @@ export default function AIBuilderAcademy() {
       </section>
 
       {/* 6. FAQ */}
-      <section id="faq" className="py-20 border-t border-border/60">
-        <div className="container mx-auto px-6 max-w-4xl">
+      <section id="faq" className="py-24 border-t border-border/60">
+        <div className="container mx-auto px-4 sm:px-6 max-w-5xl">
           <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-8">
             FAQ
           </h2>
 
-          <Accordion type="single" collapsible defaultValue="faq-0" className="space-y-3">
+          <Accordion type="single" collapsible className="space-y-4">
             {FAQS.map((item, idx) => (
               <AccordionItem
                 key={item.q}
                 value={`faq-${idx}`}
-                className="rounded-xl bg-card border border-border px-5 sm:px-6 data-[state=open]:border-emerald-400/35 transition-colors"
+                className="rounded-lg bg-card border border-border px-5 sm:px-6 data-[state=open]:border-primary/40 transition-colors"
               >
                 <AccordionTrigger className="text-left font-display text-base sm:text-lg font-semibold text-foreground hover:no-underline py-5">
                   {item.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-sm sm:text-base text-slate-300 leading-relaxed pb-5">
+                <AccordionContent className="text-sm sm:text-base text-muted-foreground leading-relaxed pb-5">
                   {item.a}
                 </AccordionContent>
               </AccordionItem>
@@ -627,24 +609,20 @@ export default function AIBuilderAcademy() {
       </section>
 
       {/* 7. FINAL CALL TO ACTION */}
-      <section className="py-20 border-t border-border/60">
-        <div className="container mx-auto px-6 max-w-4xl">
-          <div className="rounded-2xl border border-white/15 bg-gradient-to-br from-card via-card to-emerald-500/[0.08] p-8 sm:p-12 text-center">
+      <section className="py-24 border-t border-border/60">
+        <div className="container mx-auto px-4 sm:px-6 max-w-5xl">
+          <div className="rounded-xl border border-primary/20 bg-gradient-to-br from-card via-card to-primary/10 p-8 sm:p-12 text-center">
             <h2 className="font-display text-2xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">
               The class is live on Saturday, December 12. Your seat is one click away.
             </h2>
-            <p className="text-base sm:text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
+            <p className="text-base sm:text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
               Reserve your seat and build your zero-cost AI stack with me.
             </p>
-            <a
-              href={SELAR_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 h-13 px-8 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base transition-all shadow-[0_10px_30px_-8px_rgba(16,185,129,0.55)]"
-            >
-              <span>Reserve My Seat</span>
-              <ArrowRight className="w-4 h-4 shrink-0" />
-            </a>
+            <Button asChild size="lg" className="h-13 bg-primary text-primary-foreground shadow-lg shadow-primary/20">
+              <a href={SELAR_LINK} target="_blank" rel="noopener noreferrer">
+                Reserve My Seat <ArrowRight className="w-4 h-4" />
+              </a>
+            </Button>
           </div>
         </div>
       </section>
