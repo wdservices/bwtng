@@ -29,8 +29,7 @@
 - **Business Consultation**: Technical due diligence, architecture reviews, software procurement consulting, and enterprise modernization roadmaps. (https://www.bwtng.live/business-consultation)
 
 ## Educational Programs
-- **AI Builder Academy**: Intensive, cohort-based masterclass program training software engineers, founders, and students in fullstack AI product development. (https://www.bwtng.live/ai-builder-academy)
-- **Registration**: (https://www.bwtng.live/academy/register)
+- **AI Builder Academy — The Zero-Cost AI Stack Masterclass**: Live online masterclass teaching developers, founders, and builders how to set up 500M+ monthly AI tokens on free-tier and open-source models and build real software live. (https://www.bwtng.live/ai-builder-academy)
 
 ## Complete Site Map & Endpoints
 - Home: https://www.bwtng.live/
